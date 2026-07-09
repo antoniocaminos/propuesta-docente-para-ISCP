@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplicaciones para Móviles · Propuesta ISPC</title>
+  <!-- Bootstrap 5 CDN + íconos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts (moderna) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- hoja de estilo propia -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#indice-lateral" data-bs-offset="80" tabindex="0">
+
+  <!-- BARRA DE NAVEGACIÓN STICKY -->
+  <nav class="navbar navbar-expand-md sticky-top glass-nav" id="navbar-principal">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#">
+        <i class="bi bi-phone me-2"></i>ISPC · Móviles
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#presentacion">Presentación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#fundamentacion">Fundamentación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proposito">Propósito</a></li>
+          <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#objetivos">Objetivos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#organizacion">Organización</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyecto-integrador">P. Integrador</a></li>
+          <li class="nav-item"><a class="nav-link" href="#framework">Framework D2S</a></li>
+          <li class="nav-item"><a class="nav-link" href="#challenges">Challenges</a></li>
+          <li class="nav-item"><a class="nav-link" href="#evaluacion">Evaluación</a></li>
+          <li class="nav-item"><a class="nav-link" href="#moodle">Moodle</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bibliografia">Bibliografía</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" id="toggleDarkMode"><i class="bi bi-moon-stars"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-section d-flex align-items-center">
+    <div class="container text-center text-lg-start">
+      <div class="row align-items-center">
+        <div class="col-lg-8 mx-auto">
+          <span class="badge bg-primary-subtle text-primary-emphasis fs-6 fw-normal px-3 py-2 mb-3 d-inline-block">Propuesta docente 2026</span>
+          <h1 class="display-1 fw-bold lh-1">Aplicaciones<br>para Móviles</h1>
+          <p class="lead fs-3 fw-light text-secondary">Propuesta de Trabajo Docente</p>
+          <p class="fs-5 text-body-secondary">Instituto Superior Politécnico Córdoba</p>
+          <div class="d-flex flex-wrap gap-3 mt-4 justify-content-center justify-content-lg-start">
+            <span class="badge d2s-badge fs-6 py-2 px-4"><i class="bi bi-diagram-3 me-2"></i>Framework D2S</span>
+            <span class="badge bg-white text-dark border fs-6 py-2 px-4">Del Problema a la Solución Digital</span>
+          </div>
+          <blockquote class="blockquote mt-4 fs-5 fst-italic border-start border-4 border-primary ps-4">
+            “Aprender construyendo aplicaciones para resolver necesidades reales.”
+          </blockquote>
+          <a href="#presentacion" class="btn btn-primary btn-lg rounded-pill px-5 mt-3 shadow-sm">Explorar propuesta <i class="bi bi-arrow-down ms-2"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENEDOR PRINCIPAL + ÍNDICE LATERAL (scrollspy) -->
+  <div class="container-fluid px-0">
+    <div class="row g-0">
+      <!-- Índice lateral (solo en md+) -->
+      <div class="col-lg-3 d-none d-lg-block position-relative">
+        <nav id="indice-lateral" class="sticky-top pt-5 ps-4" style="top: 90px;">
+          <h6 class="text-uppercase text-muted small fw-semibold tracking-wide">Índice</h6>
+          <ul class="nav flex-column nav-pills">
+            <li class="nav-item"><a class="nav-link" href="#presentacion">Presentación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#fundamentacion">Fundamentación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proposito">Propósito Formativo</a></li>
+            <li class="nav-item"><a class="nav-link" href="#perfil">Perfil del Egresado</a></li>
+            <li class="nav-item"><a class="nav-link" href="#objetivos">Objetivos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#organizacion">Organización</a></li>
+            <li class="nav-item"><a class="nav-link" href="#proyecto-integrador">Proyecto Integrador</a></li>
+            <li class="nav-item"><a class="nav-link" href="#challenges">Development Challenges</a></li>
+            <li class="nav-item"><a class="nav-link" href="#evaluacion">Evaluación</a></li>
+            <li class="nav-item"><a class="nav-link" href="#moodle">Moodle</a></li>
+            <li class="nav-item"><a class="nav-link" href="#bibliografia">Bibliografía</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- COLUMNA PRINCIPAL DE CONTENIDO -->
+      <div class="col-lg-9">
+        <main class="px-4 px-md-5 py-5">
+
+          <!-- PRESENTACIÓN -->
+          <section id="presentacion" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Presentación</h2>
+            <p class="fs-5">Esta propuesta docente para la asignatura <strong>Aplicaciones para Móviles</strong> del ISPC se inscribe en un enfoque basado en proyectos (ABP) con fuerte orientación a la práctica profesional. Se busca que los estudiantes no solo aprendan tecnologías de vanguardia, sino que desarrollen competencias para identificar problemas reales y construir soluciones digitales desde una perspectiva integral: diseño, desarrollo, seguridad, validación y despliegue.</p>
+            <p class="fs-5">El marco pedagógico D2S (<em>Del Problema a la Solución Digital</em>) organiza el aprendizaje en ocho fases que guían al estudiante desde la comprensión del problema hasta la reflexión final. Cada fase se materializa en <strong>Development Challenges</strong> que aumentan progresivamente en complejidad.</p>
+          </section>
+
+          <!-- FUNDAMENTACIÓN -->
+          <section id="fundamentacion" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Fundamentación</h2>
+            <p class="fs-5">La industria del software demanda perfiles capaces de trabajar en entornos ágiles, con dominio de herramientas modernas y una mentalidad orientada a la resolución de problemas. Esta propuesta responde a esa necesidad mediante un currículo que integra <strong>HTML5, CSS3, Bootstrap, JavaScript, Node.js, Express, MongoDB, JWT, Git y GitHub</strong>, entre otras tecnologías.</p>
+            <p class="fs-5">Se adopta el <strong>constructivismo</strong> como base epistemológica, complementado con el <strong>Aprendizaje Basado en Competencias</strong>, donde el estudiante es el centro del proceso y construye su conocimiento a través de la práctica reflexiva y la colaboración.</p>
+          </section>
+
+          <!-- PROPÓSITO FORMATIVO -->
+          <section id="proposito" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Propósito Formativo</h2>
+            <p class="fs-5">Formar profesionales capaces de idear, diseñar, implementar y desplegar aplicaciones móviles funcionales, seguras y con una experiencia de usuario excepcional. Se promueve el pensamiento crítico, la autonomía, el trabajo en equipo y la comunicación efectiva, tanto en entornos técnicos como con stakeholders no técnicos.</p>
+            <div class="row g-3 mt-3">
+              <div class="col-md-4"><div class="p-3 bg-light rounded-4"><i class="bi bi-phone me-2 text-primary"></i> Desarrollo mobile-first</div></div>
+              <div class="col-md-4"><div class="p-3 bg-light rounded-4"><i class="bi bi-shield-check me-2 text-primary"></i> Seguridad y buenas prácticas</div></div>
+              <div class="col-md-4"><div class="p-3 bg-light rounded-4"><i class="bi bi-git me-2 text-primary"></i> Control de versiones y CI/CD</div></div>
+            </div>
+          </section>
+
+          <!-- PERFIL DEL EGRESADO -->
+          <section id="perfil" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Perfil del Egresado</h2>
+            <ul class="list-unstyled fs-5">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Domina el desarrollo frontend con HTML5, CSS3, Bootstrap y JavaScript.</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Implementa APIs REST con Node.js, Express y MongoDB.</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Aplica autenticación y autorización con JWT y bcrypt.</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Utiliza Git y GitHub para el trabajo colaborativo.</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Diseña experiencias de usuario basadas en principios de UX/UI.</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Prueba y despliega aplicaciones en entornos cloud (Render).</li>
+            </ul>
+          </section>
+
+          <!-- OBJETIVOS -->
+          <section id="objetivos" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Objetivos</h2>
+            <div class="row g-4">
+              <div class="col-md-6"><div class="card h-100 border-0 shadow-sm p-4"><i class="bi bi-bullseye fs-1 text-primary"></i><h5 class="mt-3">General</h5><p>Desarrollar una aplicación móvil completa que resuelva una necesidad del entorno local, aplicando el framework D2S y las tecnologías del stack.</p></div></div>
+              <div class="col-md-6"><div class="card h-100 border-0 shadow-sm p-4"><i class="bi bi-list-check fs-1 text-primary"></i><h5 class="mt-3">Específicos</h5><ul class="list-unstyled"><li>✓ Diseñar interfaces responsivas con Bootstrap.</li><li>✓ Construir una API REST segura.</li><li>✓ Gestionar el código con Git y GitHub.</li><li>✓ Validar la aplicación con testing básico.</li></ul></div></div>
+            </div>
+          </section>
+
+          <!-- ORGANIZACIÓN -->
+          <section id="organizacion" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Organización de la Propuesta</h2>
+            <p class="fs-5">La asignatura se organiza en 16 semanas, con encuentros semanales de 4 horas. Se combinan sesiones teórico-prácticas, laboratorios, talleres de código y revisiones de avance. El <strong>Proyecto Integrador</strong> atraviesa todo el cuatrimestre, y los <strong>Development Challenges</strong> marcan los hitos de entrega.</p>
+            <div class="bg-light p-4 rounded-4 mt-3">
+              <div class="d-flex flex-wrap gap-3 justify-content-center">
+                <span class="badge bg-primary bg-opacity-10 text-primary p-3">Semanas 1-2: D2S Fase Problem & Research</span>
+                <span class="badge bg-primary bg-opacity-10 text-primary p-3">Sem 3-5: Design & Develop</span>
+                <span class="badge bg-primary bg-opacity-10 text-primary p-3">Sem 6-9: Secure & Validate</span>
+                <span class="badge bg-primary bg-opacity-10 text-primary p-3">Sem 10-13: Release & Reflect</span>
+                <span class="badge bg-primary bg-opacity-10 text-primary p-3">Sem 14-16: Presentación final</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- PROYECTO INTEGRADOR -->
+          <section id="proyecto-integrador" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Proyecto Integrador</h2>
+            <div class="card border-0 bg-primary bg-opacity-10 p-4 rounded-4 shadow-sm">
+              <h3 class="h4"><i class="bi bi-shop me-2"></i>Marketplace para emprendedores locales</h3>
+              <p class="fs-5">A lo largo del cuatrimestre, los equipos desarrollarán una aplicación que permita a emprendedores de la región publicar y vender sus productos. La evolución será incremental: cada <strong>Development Challenge</strong> sumará funcionalidades clave (registro de usuarios, catálogo, carrito, pasarela de pago simulada, dashboard de ventas, etc.).</p>
+              <div class="mt-3 d-flex flex-wrap gap-2">
+                <span class="badge bg-white text-dark border">MVP</span>
+                <span class="badge bg-white text-dark border">Iteraciones</span>
+                <span class="badge bg-white text-dark border">Feedback continuo</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- FRAMEWORK D2S -->
+          <section id="framework" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Framework D2S</h2>
+            <p class="fs-5">El marco <strong>Del Problema a la Solución Digital</strong> organiza la propuesta en 8 fases que guían el proceso de desarrollo.</p>
+            <div class="timeline-vertical mt-4">
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-exclamation-circle"></i></span><div><h5>Problem</h5><p>Identificación del problema real y definición de alcance.</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-search"></i></span><div><h5>Research</h5><p>Investigación de usuarios, benchmark y análisis de requisitos.</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-pencil"></i></span><div><h5>Design</h5><p>Prototipado, wireframes y diseño de interfaz (UI/UX).</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-code"></i></span><div><h5>Develop</h5><p>Construcción del frontend y backend con las tecnologías del stack.</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-shield-lock"></i></span><div><h5>Secure</h5><p>Implementación de autenticación, autorización y protección de datos.</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-check-circle"></i></span><div><h5>Validate</h5><p>Pruebas unitarias, de integración y validación con usuarios.</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-cloud-upload"></i></span><div><h5>Release</h5><p>Despliegue en entorno de producción (Render) y documentación.</p></div></div>
+              <div class="timeline-item"><span class="timeline-badge"><i class="bi bi-arrow-repeat"></i></span><div><h5>Reflect</h5><p>Retrospectiva, autoevaluación y coevaluación del proceso.</p></div></div>
+            </div>
+          </section>
+
+          <!-- DEVELOPMENT CHALLENGES -->
+          <section id="challenges" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Development Challenges</h2>
+            <div class="row g-4">
+              <div class="col-md-6 col-xl-4"><div class="card challenge-card h-100"><div class="card-body"><span class="badge bg-primary mb-2">Challenge 01</span><h5><i class="bi bi-compass me-2"></i>Discover</h5><p class="small text-secondary">Comprender el problema</p><ul class="list-unstyled small"><li><strong>Objetivo:</strong> Definir el problema y el usuario.</li><li><strong>Contenidos:</strong> UX Research, entrevistas.</li><li><strong>Actividades:</strong> Mapa de empatía.</li><li><strong>Evidencias:</strong> Documento de requisitos.</li></ul></div></div></div>
+              <div class="col-md-6 col-xl-4"><div class="card challenge-card h-100"><div class="card-body"><span class="badge bg-primary mb-2">Challenge 02</span><h5><i class="bi bi-layout-three-columns me-2"></i>Build</h5><p class="small text-secondary">Construir la interfaz</p><ul class="list-unstyled small"><li><strong>Objetivo:</strong> Maquetar la interfaz con HTML/CSS/Bootstrap.</li><li><strong>Contenidos:</strong> Grid, componentes, responsive.</li><li><strong>Actividades:</strong> Prototipo navegable.</li><li><strong>Evidencias:</strong> Repositorio con el frontend.</li></ul></div></div></div>
+              <div class="col-md-6 col-xl-4"><div class="card challenge-card h-100"><div class="card-body"><span class="badge bg-primary mb-2">Challenge 03</span><h5><i class="bi bi-plug me-2"></i>Connect</h5><p class="small text-secondary">Backend y Base de Datos</p><ul class="list-unstyled small"><li><strong>Objetivo:</strong> Crear API REST con Node/Express y MongoDB.</li><li><strong>Contenidos:</strong> Rutas, controladores, modelos.</li><li><strong>Actividades:</strong> CRUD de productos.</li><li><strong>Evidencias:</strong> API documentada con Postman.</li></ul></div></div></div>
+              <div class="col-md-6 col-xl-4"><div class="card challenge-card h-100"><div class="card-body"><span class="badge bg-primary mb-2">Challenge 04</span><h5><i class="bi bi-shield me-2"></i>Secure</h5><p class="small text-secondary">Seguridad</p><ul class="list-unstyled small"><li><strong>Objetivo:</strong> Implementar autenticación JWT y bcrypt.</li><li><strong>Contenidos:</strong> Middleware, hashing, sesiones.</li><li><strong>Actividades:</strong> Login/registro.</li><li><strong>Evidencias:</strong> Pruebas de seguridad.</li></ul></div></div></div>
+              <div class="col-md-6 col-xl-4"><div class="card challenge-card h-100"><div class="card-body"><span class="badge bg-primary mb-2">Challenge 05</span><h5><i class="bi bi-check2-square me-2"></i>Validate</h5><p class="small text-secondary">Testing</p><ul class="list-unstyled small"><li><strong>Objetivo:</strong> Validar la aplicación con pruebas.</li><li><strong>Contenidos:</strong> Pruebas unitarias, integración.</li><li><strong>Actividades:</strong> Test de API y frontend.</li><li><strong>Evidencias:</strong> Informe de testing.</li></ul></div></div></div>
+              <div class="col-md-6 col-xl-4"><div class="card challenge-card h-100"><div class="card-body"><span class="badge bg-primary mb-2">Challenge 06</span><h5><i class="bi bi-rocket me-2"></i>Release</h5><p class="small text-secondary">Deploy y presentación</p><ul class="list-unstyled small"><li><strong>Objetivo:</strong> Desplegar en Render y presentar.</li><li><strong>Contenidos:</strong> Configuración de entorno, CI/CD.</li><li><strong>Actividades:</strong> Deploy y demo.</li><li><strong>Evidencias:</strong> App en producción y video.</li></ul></div></div></div>
+            </div>
+          </section>
+
+          <!-- EVALUACIÓN -->
+          <section id="evaluacion" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Evaluación</h2>
+            <p class="fs-5">Basada en <strong>Aprendizaje Basado en Proyectos (ABP)</strong> con rúbricas de desempeño. Se valoran los avances en GitHub, las presentaciones intermedias, las <em>Challenge Reviews</em>, la autoevaluación y coevaluación, y el producto final.</p>
+            <div class="row g-3 mt-3">
+              <div class="col-md-4"><div class="p-3 bg-light rounded-4"><i class="bi bi-clipboard-check me-2 text-primary"></i> Rúbricas por Challenge</div></div>
+              <div class="col-md-4"><div class="p-3 bg-light rounded-4"><i class="bi bi-people me-2 text-primary"></i> Coevaluación y autoevaluación</div></div>
+              <div class="col-md-4"><div class="p-3 bg-light rounded-4"><i class="bi bi-github me-2 text-primary"></i> Seguimiento en GitHub</div></div>
+            </div>
+          </section>
+
+          <!-- MOODLE -->
+          <section id="moodle" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Herramientas Moodle y TIC</h2>
+            <p class="fs-5">El aula virtual de Moodle será el centro de comunicación y gestión: <strong>foros</strong> de discusión, <strong>cuestionarios</strong> de autoevaluación, <strong>rúbricas</strong> digitales, <strong>entregas</strong> de evidencias, y <strong>retroalimentación</strong> personalizada. Además, se integrarán <strong>Meet</strong> y <strong>Teams</strong> para clases sincrónicas, y <strong>GitHub, Postman, VS Code y Figma</strong> como herramientas de trabajo.</p>
+          </section>
+
+          <!-- BIBLIOGRAFÍA -->
+          <section id="bibliografia" class="mb-5 reveal">
+            <h2 class="display-5 fw-semibold mb-4">Bibliografía APA</h2>
+            <ul class="list-unstyled fs-5">
+              <li class="mb-2"><i class="bi bi-book me-2 text-primary"></i>Pressman, R. S. (2020). <em>Ingeniería del software: un enfoque práctico</em>. McGraw-Hill.</li>
+              <li class="mb-2"><i class="bi bi-book me-2 text-primary"></i>Sommerville, I. (2019). <em>Ingeniería de software</em>. Pearson.</li>
+              <li class="mb-2"><i class="bi bi-book me-2 text-primary"></i>Díaz, F. & Hernández, G. (2018). <em>Aprendizaje basado en proyectos</em>. Editorial Trillas.</li>
+              <li class="mb-2"><i class="bi bi-book me-2 text-primary"></i>Vygotsky, L. S. (1978). <em>El desarrollo de los procesos psicológicos superiores</em>. Crítica.</li>
+              <li class="mb-2"><i class="bi bi-book me-2 text-primary"></i>Tobón, S. (2019). <em>Evaluación basada en competencias</em>. Editorial Kresearch.</li>
+            </ul>
+          </section>
+
+          <!-- FOOTER -->
+          <footer class="mt-5 pt-4 border-top text-secondary">
+            <div class="d-flex flex-wrap justify-content-between align-items-center">
+              <span><i class="bi bi-building me-2"></i>Instituto Superior Politécnico Córdoba · 2026</span>
+              <span class="small">Propuesta docente · Aplicaciones para Móviles</span>
+              <button id="btnPrint" class="btn btn-outline-secondary btn-sm rounded-pill"><i class="bi bi-printer me-1"></i> Imprimir PDF</button>
+            </div>
+          </footer>
+
+        </main>
+      </div><!-- fin col principal -->
+    </div><!-- fin row -->
+  </div><!-- fin container-fluid -->
+
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <button id="btnTop" class="btn btn-primary rounded-circle shadow-lg" style="position:fixed; bottom:2rem; right:2rem; width:3.5rem; height:3.5rem; display:none; z-index:999;"><i class="bi bi-arrow-up fs-4"></i></button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script propio -->
+  <script src="script.js"></script>
+</body>
+</html>
